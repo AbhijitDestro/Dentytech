@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DENTYTECH</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.4.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.cdnfonts.com/css/mona-sans" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  </head>
+  <body>
+    <div id="main">
+      <!-- Menu Overlay -->
+      <div id="menu-overlay" class="menu-overlay">
+        <div class="menu-content">
+          <div class="menu-header">
+            <h2>DENTYTECH</h2>
+            <button id="menu-close" class="menu-close">
+              <i class="ri-close-line"></i>
+            </button>
+          </div>
+          <nav class="menu-nav">
+            <ul class="menu-links">
+              <li><a href="#hero-section" class="menu-link">Home</a></li>
+              <li>
+                <a href="#services-section" class="menu-link">Services</a>
+              </li>
+              <li><a href="#tech-section" class="menu-link">Technology</a></li>
+              <li><a href="#stats-section" class="menu-link">Statistics</a></li>
+              <li><a href="#gallery-section" class="menu-link">Our Work</a></li>
+              <li><a href="#about-section" class="menu-link">About</a></li>
+              <li><a href="#footer-section" class="menu-link">Contact</a></li>
+            </ul>
+          </nav>
+          <div class="menu-footer">
+            <div class="menu-contact">
+              <p><i class="ri-mail-line"></i> info@dentytech.com</p>
+              <p><i class="ri-phone-line"></i> +1 (555) 123-4567</p>
+            </div>
+            <div class="menu-social">
+              <a href="#" class="menu-social-link"
+                ><i class="ri-youtube-line"></i
+              ></a>
+              <a href="#" class="menu-social-link"
+                ><i class="ri-instagram-line"></i
+              ></a>
+              <a href="#" class="menu-social-link"
+                ><i class="ri-facebook-box-line"></i
+              ></a>
+              <a href="#" class="menu-social-link"
+                ><i class="ri-linkedin-line"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="nav">
+        <div id="nav-part1">
+          <h3>Menu</h3>
+          <i class="ri-menu-3-line" id="menu-toggle"></i>
+        </div>
+
+        <div id="nav-part2">
+          <h1>DENTYTECH</h1>
+        </div>
+
+        <div id="nav-part3">
+          <button id="btn1">Log In</button>
+          <button id="btn2">Sign Up</button>
+        </div>
+      </div>
+
+      <!-- Hero Section -->
+      <section id="hero-section">
+        <h1 id="main-title">OUR ADVANTAGES</h1>
+        <div id="image-stack">
+          <img
+            id="img1"
+            src="https://images.unsplash.com/photo-1599566219227-2efe0c9b7f5f?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          />
+          <img
+            id="img2"
+            src="https://images.unsplash.com/photo-1525186402429-b4ff38bedec6?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          />
+          <img
+            id="img3"
+            src="https://images.unsplash.com/photo-1620736214006-6b0ad171bf48?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          />
+          <img
+            id="img4"
+            src="https://images.unsplash.com/photo-1679514878878-a4ab9c3fc5d5?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          />
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services-section">
+        <div class="section-container">
+          <h2 class="section-title">WHAT WE OFFER</h2>
+          <div class="services-grid">
+            <div class="service-item">
+              <img
+                src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Digital Scanning"
+              />
+              <h3>Digital Scanning</h3>
+              <p>
+                Advanced 3D scanning technology for precise dental impressions
+              </p>
+            </div>
+            <div class="service-item">
+              <img
+                src="https://images.unsplash.com/photo-1691933880096-4046bc9e2fa0?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="AI Diagnostics"
+              />
+              <h3>AI Diagnostics</h3>
+              <p>
+                Machine learning powered analysis for accurate treatment
+                planning
+              </p>
+            </div>
+            <div class="service-item">
+              <img
+                src="https://images.unsplash.com/photo-1609918438269-9a4c5f8fe3a4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8M2QlMjBwcmludGluZyUyMHRvb3RofGVufDB8fDB8fHww"
+                alt="3D Printing"
+              />
+              <h3>3D Printing</h3>
+              <p>
+                Custom dental prosthetics manufactured with precision technology
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technology Section -->
+      <section id="tech-section">
+        <div class="section-container">
+          <h2 class="section-title">CUTTING-EDGE TECHNOLOGY</h2>
+          <div class="tech-showcase">
+            <div class="tech-images">
+              <img
+                class="tech-img tech-img-1"
+                src="https://images.unsplash.com/photo-1562330743-fbc6ef07ca78?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fDNkJTIwcHJpbnRpbmclMjB0b290aHxlbnwwfHwwfHx8MA%3D%3D"
+                alt="Advanced Equipment"
+              />
+              <img
+                class="tech-img tech-img-2"
+                src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZGVudGFsfGVufDB8fDB8fHww"
+                alt="Digital Interface"
+              />
+              <img
+                class="tech-img tech-img-3"
+                src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1168&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Laboratory"
+              />
+            </div>
+            <div class="tech-content">
+              <div class="tech-feature">
+                <h4>Precision Engineering</h4>
+                <p>
+                  Our state-of-the-art dental technology ensures treatments are
+                  performed with millimeter accuracy, providing restorations
+                  that fit perfectly, look natural, and last longer. Every
+                  detail is crafted with precision for optimal results.
+                </p>
+              </div>
+              <div class="tech-feature">
+                <h4>Digital Workflow</h4>
+                <p>
+                  From the initial scan to the final restoration, our fully
+                  digital workflow ensures a smooth, efficient, and accurate
+                  process. This integration reduces errors, saves time, and
+                  delivers customized treatments tailored to your smile.
+                </p>
+              </div>
+              <div class="tech-feature">
+                <h4>Quality Assurance</h4>
+                <p>
+                  We follow strict quality control protocols at every step. Each
+                  restoration undergoes rigorous testing to ensure strength,
+                  durability, and aesthetic excellence, giving you peace of mind
+                  with every treatment.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Statistics Section -->
+      <section id="stats-section">
+        <div class="section-container">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <h3 class="stat-number" data-target="15000">0</h3>
+              <p>Happy Patients</p>
+            </div>
+            <div class="stat-item">
+              <h3 class="stat-number" data-target="500">0</h3>
+              <p>Partner Clinics</p>
+            </div>
+            <div class="stat-item">
+              <h3 class="stat-number" data-target="99">0</h3>
+              <p>Success Rate %</p>
+            </div>
+            <div class="stat-item">
+              <h3 class="stat-number" data-target="24">0</h3>
+              <p>Countries Served</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery Section -->
+      <section id="gallery-section">
+        <div class="section-container">
+          <h2 class="section-title">OUR WORK</h2>
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img
+                class="gallery-img"
+                src="https://images.unsplash.com/photo-1489278353717-f64c6ee8a4d2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Digital Scanning Technology"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                class="gallery-img"
+                src="https://plus.unsplash.com/premium_photo-1661433058179-f0ad89aaed7b?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="AI Diagnostic Equipment"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                class="gallery-img"
+                src="https://plus.unsplash.com/premium_photo-1661324411965-ac70942c104d?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="3D Printing Solutions"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                class="gallery-img"
+                src="https://images.unsplash.com/photo-1598013924228-f336656b163c?q=80&w=1173&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Advanced Dental Care"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                class="gallery-img"
+                src="https://images.unsplash.com/photo-1576527194426-7009645f8b5f?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Modern Dental Laboratory"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                class="gallery-img"
+                src="https://images.unsplash.com/photo-1572262279969-5145d8ecc993?q=80&w=873&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Precision Dental Tools"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about-section">
+        <div class="section-container">
+          <div class="about-content">
+            <div class="about-text">
+              <h2 class="section-title">ABOUT DENTYTECH</h2>
+              <p class="about-description">
+                Founded in 2020, DentyTech has been at the forefront of dental
+                innovation, combining cutting-edge technology with exceptional
+                patient care. Our mission is to revolutionize the dental
+                industry through AI-powered diagnostics, precision 3D printing,
+                and advanced digital workflows.
+              </p>
+              <div class="about-features">
+                <div class="about-feature">
+                  <div class="feature-icon">
+                    <i class="ri-award-line"></i>
+                  </div>
+                  <div class="feature-content">
+                    <h4>Industry Leaders</h4>
+                    <p>
+                      Recognized as pioneers in dental technology innovation
+                    </p>
+                  </div>
+                </div>
+                <div class="about-feature">
+                  <div class="feature-icon">
+                    <i class="ri-team-line"></i>
+                  </div>
+                  <div class="feature-content">
+                    <h4>Expert Team</h4>
+                    <p>50+ specialists in dental technology and patient care</p>
+                  </div>
+                </div>
+                <div class="about-feature">
+                  <div class="feature-icon">
+                    <i class="ri-global-line"></i>
+                  </div>
+                  <div class="feature-content">
+                    <h4>Global Reach</h4>
+                    <p>Serving patients and clinics across 24 countries</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="about-image">
+              <img
+                src="https://images.unsplash.com/photo-1468493858157-0da44aaf1d13?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="DentyTech Team"
+              />
+              <div class="about-overlay">
+                <div class="overlay-content">
+                  <h3>Our Vision</h3>
+                  <p>
+                    Making advanced dental care accessible to everyone through
+                    technology
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer Section -->
+      <footer id="footer-section">
+        <div class="footer-container">
+          <div class="footer-content">
+            <div class="footer-left">
+              <h2>DENTYTECH</h2>
+              <p>
+                Revolutionizing dental care through innovation and cutting-edge
+                technology. Your smile is our passion.
+              </p>
+              <div class="footer-contact">
+                <p><i class="ri-mail-line"></i> info@dentytech.com</p>
+                <p><i class="ri-phone-line"></i> +1 (555) 123-4567</p>
+                <p>
+                  <i class="ri-map-pin-line"></i> 123 Innovation Drive, Tech
+                  City
+                </p>
+              </div>
+            </div>
+            <div class="footer-center">
+              <h3>Quick Links</h3>
+              <ul class="footer-links">
+                <li><a href="#hero-section">Home</a></li>
+                <li><a href="#services-section">Services</a></li>
+                <li><a href="#tech-section">Technology</a></li>
+                <li><a href="#gallery-section">Our Work</a></li>
+                <li><a href="#stats-section">About Us</a></li>
+              </ul>
+            </div>
+            <div class="footer-right">
+              <h3>Follow Us</h3>
+              <div class="social-links">
+                <a href="#" class="social-link">
+                  <i class="ri-youtube-line"></i>
+                </a>
+                <a href="#" class="social-link">
+                  <i class="ri-instagram-line"></i>
+                </a>
+                <a href="#" class="social-link">
+                  <i class="ri-facebook-box-line"></i>
+                </a>
+                <a href="#" class="social-link">
+                  <i class="ri-linkedin-line"></i>
+                </a>
+              </div>
+              <div class="footer-award">
+                <i class="ri-trophy-line"></i>
+                <span>Best Startup 2024</span>
+              </div>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>
+              &copy; 2024 DentyTech. All rights reserved. | Privacy Policy |
+              Terms of Service
+            </p>
+          </div>
+        </div>
+      </footer>
+
+      <div id="btm">
+        <h5 id="btm-left">Your Smile, Our Passion</h5>
+        <div id="btm-center">
+          <i class="ri-arrow-down-wide-line"></i>
+        </div>
+        <div id="btm-right">
+          <div id="icons">
+            <i class="ri-youtube-line"></i>
+            <i class="ri-instagram-line"></i>
+            <i class="ri-facebook-box-line"></i>
+          </div>
+          <h5>Best Start Up Of 2024</h5>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
